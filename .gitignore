@@ -1,0 +1,54 @@
+# --- Sekrety i prywatne dane (NIGDY nie commitowac) ---
+.env
+.env.*
+!.env.example
+
+credentials.json
+credentials*.json
+service-account*.json
+*-credentials.json
+*.pem
+*.key
+
+# Lokalna lista sledzonych sprzedawcow i jej cache
+users.txt
+!users.txt.example
+user_id_cache.json
+*.cache
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Wirtualne srodowiska
+.venv/
+venv/
+env/
+ENV/
+
+# --- IDE / edytory ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Logi / output ---
+*.log
+logs/
+*.out
+
+# --- System ---
+.DS_Store
+Thumbs.db
+desktop.ini

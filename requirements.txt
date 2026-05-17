@@ -1,0 +1,6 @@
+requests==2.32.3
+gspread==6.1.4
+google-auth==2.35.0
+python-dotenv==1.0.1
+tenacity==9.0.0
+vinted-scraper==3.1.0

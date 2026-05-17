@@ -1,0 +1,11 @@
+# Skopiuj ten plik jako users.txt i wpisz wlasnych sprzedawcow.
+# Format: jedna pozycja na linie - login lub numeryczne user_id.
+# Linie zaczynajace sie od # oraz puste sa ignorowane.
+#
+# Skad wziac user_id?
+#   Otworz profil sprzedawcy w przegladarce. URL ma postac
+#   https://www.vinted.pl/member/12345678-loginsprzedawcy
+#   Liczba przed mysknikiem to user_id (pewniejsze niz sam login).
+
+# 12345678
+# inny_sprzedawca
